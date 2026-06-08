@@ -1,0 +1,122 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle, #9c6644 0%, #4a2c11 100%);
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    border: 4px solid #dda15e;
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #f4a261;
+    text-shadow: 2px 2px 4px #000;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+#skore {
+    color: #e9c46a;
+    font-weight: bold;
+}
+
+#btn-susenka {
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    text-indent: -9999px; 
+    background: url('https://img.icons8.com/emoji/256/cookie-emoji.png') no-repeat center;
+    background-size: contain;
+    filter: drop-shadow(0px 10px 15px rgba(0,0,0,0.6));
+    transition: transform 0.05s ease-in-out, filter 0.2s;
+}
+
+#btn-susenka:hover {
+    filter: drop-shadow(0px 12px 20px rgba(244, 162, 97, 0.4)) brightness(1.1);
+}
+
+#btn-susenka:active {
+    transform: scale(0.92);
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #dda15e, transparent);
+    margin: 25px 0;
+}
+
+h3 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #f4a261;
+}
+
+#sekce-obchod button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(to bottom, #b58258, #7f5539);
+    border: 2px solid #dda15e;
+    border-radius: 8px;
+    cursor: pointer;
+    text-shadow: 1px 1px 2px #000;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+}
+
+#sekce-obchod button:hover {
+    background: linear-gradient(to bottom, #cf986c, #9c6644);
+    box-shadow: 0 6px 12px rgba(244, 162, 97, 0.2);
+}
+
+#sekce-obchod button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+#btn-risk {
+    background: linear-gradient(to bottom, #e76f51, #264653) !important;
+    border: 2px solid #e9c46a !important;
+}
+
+#sekce-obchod {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
